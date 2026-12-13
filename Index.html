@@ -1,318 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Airtel Lite -</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #f5f6f8;
-    color: #444;
-}
-
-.page {
-    width: 100%;
-    max-width: 650px;
-    min-height: 100vh;
-    margin: auto;
-    background: white;
-    display: flex;
-    flex-direction: column;
-}
-
-.demo-banner {
-    background: #fff2f2;
-    color: #c51d30;
-    text-align: center;
-    padding: 9px;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
-.main {
-    padding: 65px 32px 65px;
-    text-align: center;
-    flex: 1;
-}
-
-.brand {
-    margin-bottom: 125px;
-}
-
-.brand-name {
-    font-size: 59px;
-    font-weight: 800;
-    color: #e31e32;
-    letter-spacing: -3px;
-}
-
-.tagline {
-    color: #d52a39;
-    font-size: 15px;
-    margin-top: 4px;
-    letter-spacing: .3px;
-}
-
-.heading {
-    font-size: 29px;
-    font-weight: 600;
-    color: #626262;
-    margin-bottom: 78px;
-}
-
-.phone-box {
-    height: 105px;
-    border: 2.5px solid #1976b9;
-    border-radius: 16px;
-    display: flex;
-    align-items: center;
-    padding: 0 25px;
-    margin-bottom: 60px;
-    text-align: left;
-}
-
-.flag {
-    font-size: 25px;
-    margin-right: 12px;
-}
-
-.country-code {
-    font-size: 24px;
-    font-weight: 600;
-    color: #292929;
-    white-space: nowrap;
-}
-
-.phone-number {
-    font-size: 23px;
-    color: #444;
-    margin-left: 13px;
-    letter-spacing: 1px;
-}
-
-.label {
-    font-size: 25px;
-    color: #888;
-    margin-bottom: 32px;
-}
-
-.code-area {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 19px;
-    margin-bottom: 90px;
-}
-
-.code-box {
-    width: 84px;
-    height: 90px;
-    border: 2.5px solid #1976b9;
-    border-radius: 16px;
-    background: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #777;
-    font-size: 24px;
-}
-
-.eye {
-    font-size: 25px;
-    margin-left: 2px;
-}
-
-.login {
-    width: 100%;
-    height: 85px;
-    border: none;
-    border-radius: 15px;
-    background: #dedede;
-    color: white;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-.footer {
-    background: #f8f9fb;
-    padding: 45px 20px 35px;
-    text-align: center;
-}
-
-.footer .brand {
-    margin-bottom: 35px;
-}
-
-.footer .brand-name {
-    font-size: 53px;
-}
-
-.footer .tagline {
-    font-size: 14px;
-}
-
-.collaboration {
-    font-size: 22px;
-    line-height: 2.1;
-    color: #666;
-}
-
-.bank {
-    font-size: 22px;
-    color: #555;
-}
-
-.copyright {
-    border-top: 1px solid #e4e4e4;
-    margin-top: 45px;
-    padding-top: 30px;
-    color: #999;
-    font-size: 19px;
-}
-
-@media(max-width: 500px) {
-    .main {
-        padding: 65px 25px 60px;
-    }
-
-    .brand {
-        margin-bottom: 115px;
-    }
-
-    .brand-name {
-        font-size: 53px;
-    }
-
-    .heading {
-        font-size: 23px;
-        margin-bottom: 65px;
-    }
-
-    .phone-box {
-        height: 90px;
-        padding: 0 14px;
-    }
-
-    .country-code {
-        font-size: 20px;
-    }
-
-    .phone-number {
-        font-size: 19px;
-        margin-left: 9px;
-    }
-
-    .pin-area {
-        gap: 12px;
-        margin-bottom: 80px;
-    }
-
-    .pin-box {
-        width: 65px;
-        height: 75px;
-        border-radius: 14px;
-    }
-
-    .label {
-        font-size: 22px;
-    }
-
-    .login {
-        height: 80px;
-    }
-
-    .collaboration,
-    .bank {
-        font-size: 19px;
-    }
-
-    .copyright {
-        font-size: 16px;
-    }
-}
-</style>
+  <base target="_top">
+  <meta charset="utf-8">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#263244;font:16px Arial,sans-serif}
+    header{background:#fff;border-bottom:1px solid #e4e8ee;padding:20px;text-align:center}
+    .brand{font-size:22px;font-weight:700;color:#176b61}.wrap{max-width:760px;margin:32px auto;padding:0 16px}
+    .card{background:#fff;border-radius:18px;padding:30px;box-shadow:0 8px 28px #20304010}
+    h1{text-align:center;margin:0 0 8px;font-size:28px}.intro{text-align:center;color:#687386;line-height:1.6;margin:0 0 26px}
+    h2{font-size:19px;margin:26px 0 16px;padding-bottom:8px;border-bottom:1px solid #e9edf2}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{margin-bottom:16px}
+    label{display:block;font-weight:600;font-size:14px;margin-bottom:7px}
+    input,select,textarea{width:100%;border:1px solid #ccd5df;border-radius:9px;padding:12px;font:inherit;background:white}
+    textarea{min-height:90px;resize:vertical}.phone{display:grid;grid-template-columns:115px 1fr;gap:8px}
+    .notice{background:#f5f8fb;border:1px solid #e1e8ef;border-radius:10px;padding:14px;line-height:1.55;font-size:13px;color:#526174}
+    .consent{display:flex;gap:10px;align-items:flex-start;margin:18px 0}.consent input{width:auto;margin-top:3px}
+    button{width:100%;padding:15px;border:0;border-radius:10px;background:#176b61;color:white;font-weight:700;font-size:16px;cursor:pointer}
+    button:disabled{opacity:.6;cursor:wait}.msg{display:none;padding:14px;border-radius:9px;margin-top:16px;line-height:1.5}
+    .ok{display:block;background:#e9f7ef;color:#17623b}.err{display:block;background:#fff0f0;color:#a52d2d}
+    .small{font-size:12px;color:#778294;line-height:1.5;text-align:center;margin-top:18px}
+    @media(max-width:600px){.grid{grid-template-columns:1fr}.card{padding:22px 18px}.wrap{margin:18px auto}}
+  </style>
 </head>
-
 <body>
+<header><div class="brand">Independent Loan Application Portal</div></header>
+<div class="wrap"><main class="card">
+  <h1>Loan application</h1>
+  <p class="intro">Complete the details below. You will receive an email verification link before your application is recorded as submitted.</p>
+  <form id="applicationForm">
+    <h2>Loan details</h2>
+    <div class="grid">
+      <div class="field"><label for="loanType">Loan type</label><select id="loanType" required><option>Personal Loan</option><option>Business Loan</option><option>Education Loan</option><option>Emergency Loan</option><option>Home Improvement Loan</option></select></div>
+      <div class="field"><label for="amount">Requested amount</label><input id="amount" type="number" min="1" step="any" required></div>
+      <div class="field"><label for="currency">Currency</label><select id="currency"><option value="KES">KES</option><option value="USD">USD</option><option value="UGX">UGX</option><option value="TZS">TZS</option><option value="RWF">RWF</option><option value="CDF">CDF</option></select></div>
+      <div class="field"><label for="duration">Duration</label><select id="duration"><option value="6">6 months</option><option value="12" selected>12 months</option><option value="18">18 months</option><option value="24">24 months</option><option value="36">36 months</option><option value="48">48 months</option><option value="60">60 months</option></select></div>
+    </div>
+    <div class="field"><label for="purpose">Purpose of loan</label><textarea id="purpose" maxlength="1000" required></textarea></div>
 
-<div class="page">
-
-    <div class="demo-banner">
-        AN OFFICIAL AIRTEL SERVICE
+    <h2>Applicant details</h2>
+    <div class="grid">
+      <div class="field"><label for="firstName">First name</label><input id="firstName" maxlength="80" required></div>
+      <div class="field"><label for="lastName">Last name</label><input id="lastName" maxlength="80" required></div>
+      <div class="field"><label for="email">Email address</label><input id="email" type="email" maxlength="160" required></div>
+      <div class="field"><label for="phone">Phone number</label><div class="phone"><select id="countryCode"><option value="+254">+254 (Kenya)</option><option value="+243">+243</option><option value="+256">+256</option><option value="+255">+255</option><option value="+250">+250</option></select><input id="phone" type="tel" inputmode="numeric" placeholder="712345678" required></div></div>
+      <div class="field"><label for="employment">Employment status</label><select id="employment"><option>Employed</option><option>Self-employed</option><option>Business Owner</option><option>Unemployed</option><option>Student</option></select></div>
+      <div class="field"><label for="income">Annual income (selected currency)</label><input id="income" type="number" min="0" step="any" required></div>
     </div>
 
-    <main class="main">
-
-        <div class="brand">
-            <div class="brand-name">◉ airtel</div>
-            <div class="tagline">
-                A REASON TO <b>IMAGINE</b>
-            </div>
-        </div>
-
-        <h2 class="heading">
-            CONNECT TO AIRTEL LITE
-        </h2>
-
-        <div class="phone-box">
-            <span class="flag">🇨🇩</span>
-            <span class="country-code">+243</span>
-            <span class="phone-number">9** *** ***</span>
-        </div>
-
-        <div class="label">
-            Enter Your pin
-        </div>
-
-        <div class="pin-area">
-            <div class="pin-box">•</div>
-            <div class="pin-box">•</div>
-            <div class="pin-box">•</div>
-            <div class="pin-box">•</div>
-            <span class="eye">👁️</span>
-        </div>
-
-        <button class="login" enabled>
-            LOGIN
-        </button>
-
-    </main>
-
-    <footer class="footer">
-
-        <div class="brand">
-            <div class="brand-name">◉ airtel</div>
-            <div class="tagline">
-                A REASON TO <b>IMAGINE</b>
-            </div>
-        </div>
-
-        <div class="collaboration">
-            In collaboration with
-        </div>
-
-        <div class="bank">
-            Central Bank of Congo
-        </div>
-
-        <div class="copyright">
-            © 2026 Airtel Congo. All rights reserved.
-            <br><br>
-            UI official.
-        </div>
-
-    </footer>
-
-</div>
-
+    <div class="notice"><strong>Privacy notice:</strong> The information you provide will be used to receive, verify, assess and respond to this loan application. It will be stored in a restricted-access application record. Do not enter passwords, PINs, bank login details or one-time verification codes. Email verification confirms access to your email address; it does not approve a loan.</div>
+    <label class="consent"><input type="checkbox" id="consent" required><span>I confirm that the information provided is accurate and consent to its collection and use for processing this application as described above.</span></label>
+    <button id="submitBtn" type="submit">Send email verification link</button>
+    <div id="message" class="msg" role="status" aria-live="polite"></div>
+  </form>
+  <p class="small">Submitting this form does not guarantee approval or create a loan offer. Please submit only information requested for this application.</p>
+</main></div>
+<script>
+const form = document.getElementById('applicationForm');
+const btn = document.getElementById('submitBtn');
+const msg = document.getElementById('message');
+form.addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  msg.className = 'msg'; msg.textContent = '';
+  if (!form.reportValidity()) return;
+  const data = {
+    loanType: val('loanType'), amount: val('amount'), currency: val('currency'),
+    duration: val('duration'), purpose: val('purpose'), firstName: val('firstName'),
+    lastName: val('lastName'), email: val('email'), countryCode: val('countryCode'),
+    phone: val('phone'), employment: val('employment'), income: val('income'),
+    consent: document.getElementById('consent').checked
+  };
+  btn.disabled = true; btn.textContent = 'Sending verification email…';
+  google.script.run.withSuccessHandler(function(r) {
+    msg.className = 'msg ok'; msg.textContent = r.message;
+    btn.textContent = 'Verification email sent';
+  }).withFailureHandler(function(e) {
+    msg.className = 'msg err'; msg.textContent = e && e.message ? e.message : 'Unable to submit right now. Please try again.';
+    btn.disabled = false; btn.textContent = 'Send email verification link';
+  }).submitApplication(data);
+});
+function val(id){return document.getElementById(id).value.trim();}
+</script>
 </body>
 </html>
